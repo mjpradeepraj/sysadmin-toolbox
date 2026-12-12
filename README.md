@@ -75,6 +75,10 @@ Run with `sudo` for complete results on system directories. Scanning `/` can tak
 
 These scripts are provided **"as is"**, without warranty of any kind. You use them at your own risk. The author is not liable for data loss, system damage, downtime, or any other consequence of their use. Review every script and command before running it, especially with elevated privileges, and test on a non-production system first. See [DISCLAIMER.md](DISCLAIMER.md) for the full notice.
 
+## AI-assisted creation
+
+The scripts and documentation in this repository were created with the assistance of AI ([Claude](https://claude.ai), by Anthropic). AI-generated code and text can contain mistakes or make assumptions that don't hold on your system, so read and test everything before relying on it.
+
 ## License
 
 Released under the [MIT License](LICENSE).

@@ -25,6 +25,10 @@ To the maximum extent permitted by law, the author and contributors are not liab
 - **Least privilege.** Use elevated privileges only when necessary.
 - **Review suggestions.** Cleanup commands printed by scripts are suggestions and are never run automatically. Check each one before using it.
 
+## AI-generated content
+
+The scripts and documentation in this repository were created with the assistance of AI (Claude, by Anthropic). AI-generated content can be incorrect, incomplete, or unsuited to your environment. It should be reviewed and tested like any other untrusted code before use.
+
 ## Not professional advice
 
 Nothing in this repository is professional, legal, or security advice. Use your own judgement and follow your organisation's policies and change-management processes.

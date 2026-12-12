@@ -17,6 +17,8 @@
 # DISCLAIMER: Provided "as is", without warranty of any kind. This script only
 # reads and reports; the cleanup commands it prints are suggestions and are NOT
 # run automatically. Review any command before running it. See ../DISCLAIMER.md.
+#
+# Created with AI assistance (Claude, by Anthropic). Review and test before use.
 
 set -uo pipefail
 
